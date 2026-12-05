@@ -1,0 +1,254 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="100%" height="100%">
+  <defs>
+    <style>
+      .font-sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+      .bold { font-weight: 700; }
+      .semibold { font-weight: 600; }
+      .medium { font-weight: 500; }
+      .shadow-card { filter: drop-shadow(0 4px 6px rgba(0, 0, 0, 0.04)); }
+    </style>
+  </defs>
+
+  <!-- Background canvas -->
+  <rect width="1280" height="720" fill="#F1F5F9" />
+
+  <!-- Top Navbar Background -->
+  <rect x="220" y="0" width="1060" height="64" fill="#FFFFFF" />
+  <line x1="220" y1="64" x2="1280" y2="64" stroke="#E2E8F0" stroke-width="1" />
+
+  <!-- Top Navbar User Info (fikri - Admin) -->
+  <text x="1210" y="32" text-anchor="end" class="font-sans" font-size="13" fill="#334155">fikri</text>
+  <text x="1210" y="47" text-anchor="end" class="font-sans" font-size="11" fill="#94A3B8">Admin</text>
+  <!-- User Avatar Circle -->
+  <circle cx="1235" cy="35" r="16" fill="#F1F5F9" />
+  <g transform="translate(1224, 24)" fill="#64748B">
+    <circle cx="11" cy="7" r="4.5" />
+    <path d="M4 19c0-3.5 3.5-5.5 7-5.5s7 2 7 5.5" />
+  </g>
+
+  <!-- Sidebar (Royal Blue) -->
+  <rect x="0" y="0" width="220" height="720" fill="#3164F4" />
+
+  <!-- Sidebar Logo (Awning + SITOKO) -->
+  <g transform="translate(30, 24)">
+    <!-- Store Awning Icon -->
+    <path d="M2 14h28v4a4 4 0 0 1-4 4 4 4 0 0 1-4-4 4 4 0 0 1-4 4 4 4 0 0 1-4-4 4 4 0 0 1-4 4 4 4 0 0 1-4-4 4 4 0 0 1-4 4v-4z" fill="#FFFFFF" opacity="0.95" />
+    <path d="M4 14l3-10h18l3 10H4z" fill="#FFFFFF" />
+    <text x="42" y="19" class="font-sans bold" font-size="21" fill="#FFFFFF" letter-spacing="0.5">SITOKO</text>
+  </g>
+
+  <!-- Sidebar Menu Items -->
+  <!-- 1. Dashboard (Active) -->
+  <g transform="translate(0, 85)">
+    <g transform="translate(24, 8)" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round">
+      <polyline points="2 12 6 8 10 11 16 4" />
+      <polyline points="12 4 16 4 16 8" />
+      <line x1="2" y1="16" x2="16" y2="16" />
+    </g>
+    <text x="54" y="22" class="font-sans semibold" font-size="13.5" fill="#FFFFFF">Dashboard</text>
+  </g>
+
+  <!-- 2. Produk -->
+  <g transform="translate(0, 135)">
+    <g transform="translate(24, 8)" fill="none" stroke="#FFFFFF" stroke-width="1.8" opacity="0.85" stroke-linecap="round">
+      <rect x="2" y="3" width="16" height="14" rx="2" />
+      <path d="M2 8h16" />
+      <path d="M10 8v9" />
+    </g>
+    <text x="54" y="22" class="font-sans medium" font-size="13.5" fill="#FFFFFF" opacity="0.9">Produk</text>
+  </g>
+
+  <!-- 3. Categori -->
+  <g transform="translate(0, 185)">
+    <g transform="translate(24, 8)" fill="none" stroke="#FFFFFF" stroke-width="1.8" opacity="0.85" stroke-linecap="round">
+      <path d="M17 10L10 3H3v7l7 7 7-7z" />
+      <circle cx="6.5" cy="6.5" r="1.5" fill="#FFFFFF" />
+    </g>
+    <text x="54" y="22" class="font-sans medium" font-size="13.5" fill="#FFFFFF" opacity="0.9">Categori</text>
+  </g>
+
+  <!-- 4. Transaksi Penjualan -->
+  <g transform="translate(0, 235)">
+    <g transform="translate(24, 8)" fill="none" stroke="#FFFFFF" stroke-width="1.8" opacity="0.85" stroke-linecap="round">
+      <rect x="2" y="4" width="16" height="13" rx="2" />
+      <line x1="2" y1="8" x2="18" y2="8" />
+      <line x1="6" y1="12" x2="10" y2="12" />
+    </g>
+    <text x="54" y="22" class="font-sans medium" font-size="13.5" fill="#FFFFFF" opacity="0.9">Transaksi Penjualan</text>
+  </g>
+
+  <!-- 5. Laporan Penjualan -->
+  <g transform="translate(0, 285)">
+    <g transform="translate(24, 8)" fill="none" stroke="#FFFFFF" stroke-width="1.8" opacity="0.85" stroke-linecap="round">
+      <rect x="3" y="3" width="14" height="14" rx="2" />
+      <line x1="3" y1="7" x2="17" y2="7" />
+      <circle cx="7" cy="11" r="1" fill="#FFFFFF" />
+      <circle cx="11" cy="11" r="1" fill="#FFFFFF" />
+    </g>
+    <text x="54" y="22" class="font-sans medium" font-size="13.5" fill="#FFFFFF" opacity="0.9">Laporan Penjualan</text>
+  </g>
+
+  <!-- 6. Profile -->
+  <g transform="translate(0, 335)">
+    <g transform="translate(24, 8)" fill="none" stroke="#FFFFFF" stroke-width="1.8" opacity="0.85" stroke-linecap="round">
+      <circle cx="10" cy="7" r="4" />
+      <path d="M3 17c0-3.5 3.5-5 7-5s7 1.5 7 5" />
+    </g>
+    <text x="54" y="22" class="font-sans medium" font-size="13.5" fill="#FFFFFF" opacity="0.9">Profile</text>
+  </g>
+
+  <!-- Collapse Button (Circle with arrow) -->
+  <circle cx="105" cy="425" r="18" fill="#4B77F7" />
+  <path d="M108 419l-5 6 5 6" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+
+  <!-- Main Content Dashboard -->
+  <!-- Header Title -->
+  <text x="245" y="110" class="font-sans semibold" font-size="24" fill="#334155">Dashboard - SITOKO</text>
+
+  <!-- 3 Top Metric Cards -->
+  <!-- Card 1: STOK PRODUK -->
+  <g transform="translate(245, 135)" class="shadow-card">
+    <rect width="320" height="105" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" />
+    <rect width="4" height="105" rx="2" fill="#3B82F6" />
+    <text x="24" y="35" class="font-sans bold" font-size="11" fill="#3B82F6" letter-spacing="0.5">STOK PRODUK</text>
+    <text x="24" y="75" class="font-sans bold" font-size="28" fill="#1E293B">1096</text>
+    <!-- Cabinet Icon -->
+    <g transform="translate(245, 25)" fill="#CBD5E1">
+      <rect x="0" y="0" width="22" height="24" rx="3" />
+      <rect x="25" y="0" width="22" height="24" rx="3" />
+      <rect x="0" y="27" width="22" height="24" rx="3" />
+      <rect x="25" y="27" width="22" height="24" rx="3" />
+    </g>
+  </g>
+
+  <!-- Card 2: ITEM PRODUK -->
+  <g transform="translate(585, 135)" class="shadow-card">
+    <rect width="320" height="105" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" />
+    <rect width="4" height="105" rx="2" fill="#3B82F6" />
+    <text x="24" y="35" class="font-sans bold" font-size="11" fill="#3B82F6" letter-spacing="0.5">ITEM PRODUK</text>
+    <text x="24" y="75" class="font-sans bold" font-size="28" fill="#1E293B">20</text>
+    <!-- Box Icon -->
+    <g transform="translate(245, 26)" fill="#CBD5E1">
+      <path d="M6 8l18-7 18 7-18 6L6 8z" />
+      <path d="M4 12l18 6v28l-18-8V12z" />
+      <path d="M44 12L26 18v28l18-8V12z" />
+    </g>
+  </g>
+
+  <!-- Card 3: KATEGORI PRODUK -->
+  <g transform="translate(925, 135)" class="shadow-card">
+    <rect width="320" height="105" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" />
+    <rect width="4" height="105" rx="2" fill="#3B82F6" />
+    <text x="24" y="35" class="font-sans bold" font-size="11" fill="#3B82F6" letter-spacing="0.5">KATEGORI PRODUK</text>
+    <text x="24" y="75" class="font-sans bold" font-size="28" fill="#1E293B">10</text>
+    <!-- Layers Icon -->
+    <g transform="translate(250, 24)" fill="#CBD5E1">
+      <path d="M22 2l-20 10 20 10 20-10-20-10z" />
+      <path d="M2 18l20 10 20-10" fill="none" stroke="#CBD5E1" stroke-width="4" stroke-linecap="round" />
+      <path d="M2 26l20 10 20-10" fill="none" stroke="#CBD5E1" stroke-width="4" stroke-linecap="round" />
+    </g>
+  </g>
+
+  <!-- Lower Section: 2 Panels -->
+  <!-- Left Panel: Produk Terbaru (Line Chart) -->
+  <g transform="translate(245, 265)" class="shadow-card">
+    <rect width="660" height="425" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" />
+    <!-- Panel Header Bar -->
+    <rect width="660" height="46" rx="8" fill="#3164F4" />
+    <rect y="38" width="660" height="8" fill="#3164F4" />
+    <text x="20" y="28" class="font-sans bold" font-size="15" fill="#FFFFFF">Produk Terbaru</text>
+
+    <!-- Legend: Jumlah Stok -->
+    <rect x="260" y="75" width="40" height="16" fill="none" stroke="#3164F4" stroke-width="2" />
+    <text x="310" y="88" class="font-sans" font-size="12" fill="#475569">Jumlah Stok</text>
+
+    <!-- Chart Y-Axis Values & Grid Lines -->
+    <text x="35" y="115" class="font-sans" font-size="12" fill="#64748B">50</text>
+    <line x1="55" y1="110" x2="620" y2="110" stroke="#E2E8F0" stroke-width="1" />
+
+    <text x="35" y="155" class="font-sans" font-size="12" fill="#64748B">45</text>
+    <line x1="55" y1="150" x2="620" y2="150" stroke="#E2E8F0" stroke-width="1" />
+
+    <text x="35" y="195" class="font-sans" font-size="12" fill="#64748B">40</text>
+    <line x1="55" y1="190" x2="620" y2="190" stroke="#E2E8F0" stroke-width="1" />
+
+    <text x="35" y="235" class="font-sans" font-size="12" fill="#64748B">35</text>
+    <line x1="55" y1="230" x2="620" y2="230" stroke="#E2E8F0" stroke-width="1" />
+
+    <text x="35" y="275" class="font-sans" font-size="12" fill="#64748B">30</text>
+    <line x1="55" y1="270" x2="620" y2="270" stroke="#E2E8F0" stroke-width="1" />
+
+    <text x="35" y="315" class="font-sans" font-size="12" fill="#64748B">25</text>
+    <line x1="55" y1="310" x2="620" y2="310" stroke="#E2E8F0" stroke-width="1" />
+
+    <text x="35" y="355" class="font-sans" font-size="12" fill="#64748B">20</text>
+    <line x1="55" y1="350" x2="620" y2="350" stroke="#E2E8F0" stroke-width="1" />
+
+    <!-- Vertical Chart Grid Lines -->
+    <line x1="200" y1="110" x2="200" y2="380" stroke="#E2E8F0" stroke-width="1" />
+    <line x1="340" y1="110" x2="340" y2="380" stroke="#E2E8F0" stroke-width="1" />
+    <line x1="480" y1="110" x2="480" y2="380" stroke="#E2E8F0" stroke-width="1" />
+
+    <!-- Stock Spline Line Chart -->
+    <path d="M55 350 C120 355, 160 360, 200 350 C260 340, 310 110, 340 110 C380 110, 440 240, 480 270 C530 310, 580 390, 610 405" fill="none" stroke="#3164F4" stroke-width="3" stroke-linecap="round" />
+
+    <!-- Data Points on Curve -->
+    <circle cx="55" cy="350" r="5" fill="#3164F4" />
+    <circle cx="200" cy="350" r="5" fill="#3164F4" />
+    <circle cx="340" cy="110" r="5" fill="#3164F4" />
+    <circle cx="480" cy="270" r="5" fill="#3164F4" />
+  </g>
+
+  <!-- Right Panel: Kategori Produk Terbanyak (Pie Chart) -->
+  <g transform="translate(925, 265)" class="shadow-card">
+    <rect width="320" height="425" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" />
+    <!-- Panel Header Bar -->
+    <rect width="320" height="46" rx="8" fill="#3164F4" />
+    <rect y="38" width="320" height="8" fill="#3164F4" />
+    <text x="20" y="28" class="font-sans bold" font-size="15" fill="#FFFFFF">Kategori Produk Terbanyak</text>
+
+    <!-- Legend List -->
+    <g transform="translate(80, 70)">
+      <!-- Bahan Sembako -->
+      <rect x="0" y="0" width="40" height="12" rx="2" fill="#3B82F6" />
+      <text x="48" y="10" class="font-sans" font-size="12" fill="#475569">Bahan Sembako</text>
+
+      <!-- Peralatan Rumah -->
+      <rect x="0" y="22" width="40" height="12" rx="2" fill="#10B981" />
+      <text x="48" y="32" class="font-sans" font-size="12" fill="#475569">Peralatan Rumah</text>
+
+      <!-- Minuman -->
+      <rect x="0" y="44" width="40" height="12" rx="2" fill="#06B6D4" />
+      <text x="48" y="54" class="font-sans" font-size="12" fill="#475569">Minuman</text>
+
+      <!-- Produk Kebersihan -->
+      <rect x="0" y="66" width="40" height="12" rx="2" fill="#F59E0B" />
+      <text x="48" y="76" class="font-sans" font-size="12" fill="#475569">Produk Kebersihan</text>
+
+      <!-- Perlengkapan Bayi -->
+      <rect x="0" y="88" width="40" height="12" rx="2" fill="#EF4444" />
+      <text x="48" y="98" class="font-sans" font-size="12" fill="#475569">Perlengkapan Bayi</text>
+    </g>
+
+    <!-- Pie Chart Graphic -->
+    <g transform="translate(160, 290)">
+      <!-- Blue slice (Sembako ~40%) -->
+      <path d="M0 0 L0 -75 A75 75 0 0 1 75 25 Z" fill="#3B82F6" />
+      <!-- Green slice (Peralatan Rumah ~28%) -->
+      <path d="M0 0 L75 25 A75 75 0 0 1 -70 25 Z" fill="#10B981" />
+      <!-- Cyan slice (Minuman ~14%) -->
+      <path d="M0 0 L-70 25 A75 75 0 0 1 -70 -25 Z" fill="#06B6D4" />
+      <!-- Yellow slice (Produk Kebersihan ~10%) -->
+      <path d="M0 0 L-70 -25 A75 75 0 0 1 -35 -65 Z" fill="#F59E0B" />
+      <!-- Red slice (Perlengkapan Bayi ~8%) -->
+      <path d="M0 0 L-35 -65 A75 75 0 0 1 0 -75 Z" fill="#EF4444" />
+
+      <!-- White gap separators between slices -->
+      <line x1="0" y1="0" x2="0" y2="-75" stroke="#FFFFFF" stroke-width="2.5" />
+      <line x1="0" y1="0" x2="75" y2="25" stroke="#FFFFFF" stroke-width="2.5" />
+      <line x1="0" y1="0" x2="-70" y2="25" stroke="#FFFFFF" stroke-width="2.5" />
+      <line x1="0" y1="0" x2="-70" y2="-25" stroke="#FFFFFF" stroke-width="2.5" />
+      <line x1="0" y1="0" x2="-35" y2="-65" stroke="#FFFFFF" stroke-width="2.5" />
+    </g>
+  </g>
+</svg>

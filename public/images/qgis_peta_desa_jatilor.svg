@@ -1,0 +1,236 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="100%" height="100%">
+  <defs>
+    <style>
+      .font-sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+      .bold { font-weight: 700; }
+      .semibold { font-weight: 600; }
+      .medium { font-weight: 500; }
+      .shadow-box { filter: drop-shadow(0 4px 10px rgba(0, 0, 0, 0.3)); }
+    </style>
+    <linearGradient id="satGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3F4E3A" />
+      <stop offset="35%" stop-color="#5B684B" />
+      <stop offset="70%" stop-color="#4A5844" />
+      <stop offset="100%" stop-color="#384332" />
+    </linearGradient>
+    <pattern id="cropGrid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <rect width="40" height="40" fill="none" stroke="#6B7A58" stroke-width="0.75" opacity="0.35" />
+      <line x1="0" y1="20" x2="40" y2="20" stroke="#7A8B63" stroke-width="0.5" opacity="0.25" />
+    </pattern>
+    <linearGradient id="panelGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="100%" stop-color="#F8FAFC" />
+    </linearGradient>
+  </defs>
+
+  <rect width="1280" height="720" fill="#0A0A0C" />
+  <rect x="20" y="20" width="1240" height="680" fill="#FFFFFF" rx="4" stroke="#CBD5E1" stroke-width="1.5" />
+
+  <g fill="#475569" font-size="10" class="font-sans">
+    <text x="120" y="38">110.800</text>
+    <text x="260" y="38">110.805</text>
+    <text x="400" y="38">110.810</text>
+    <text x="540" y="38">110.815</text>
+    <text x="680" y="38">110.820</text>
+    <text x="820" y="38">110.825</text>
+    <text x="960" y="38">110.830</text>
+  </g>
+
+  <rect x="35" y="48" width="875" height="635" fill="url(#satGrad)" stroke="#1E293B" stroke-width="2" />
+  <rect x="35" y="48" width="875" height="635" fill="url(#cropGrid)" />
+
+  <path d="M 40 180 Q 220 200 320 150 T 600 90 T 880 70" fill="none" stroke="#38BDF8" stroke-width="4.5" opacity="0.85" />
+  <path d="M 280 250 Q 340 320 400 480 T 520 670" fill="none" stroke="#0284C7" stroke-width="3" opacity="0.8" />
+  <path d="M 680 50 Q 750 250 820 420 T 900 550" fill="none" stroke="#38BDF8" stroke-width="3.5" opacity="0.75" />
+
+  <!-- Village Boundary Polygon -->
+  <path d="M 460 70 
+           C 550 65, 590 120, 560 210
+           C 540 260, 480 270, 450 340
+           C 430 400, 410 460, 350 490
+           C 290 520, 220 540, 180 570
+           C 150 595, 230 630, 320 645
+           C 420 660, 560 670, 640 650
+           C 680 620, 680 530, 650 480
+           C 620 440, 580 390, 570 330
+           C 560 280, 600 230, 600 160
+           C 600 100, 520 75, 460 70 Z"
+        fill="#EAB308" fill-opacity="0.18" stroke="#EAB308" stroke-width="5" stroke-dasharray="14 4" />
+
+  <!-- Roads -->
+  <g stroke="#EF4444" stroke-width="2.5" fill="none" stroke-linecap="round">
+    <path d="M 280 470 L 480 480 L 590 560 L 640 620" />
+    <path d="M 330 460 L 360 520 L 410 540" />
+    <path d="M 400 430 L 460 480 L 480 540 L 510 590" />
+    <path d="M 440 370 L 480 430 L 550 470" />
+    <path d="M 500 250 L 530 330 L 550 420" />
+    <path d="M 520 120 L 540 200 L 520 260" />
+    <path d="M 230 540 L 300 560 L 390 580" />
+    <path d="M 450 510 L 540 530 L 620 590" />
+  </g>
+
+  <!-- RT Boundaries -->
+  <g stroke="#FDE047" stroke-width="1.8" stroke-dasharray="5 4" fill="none">
+    <path d="M 320 480 L 380 470 L 420 500" />
+    <path d="M 390 510 L 440 500 L 480 530" />
+    <path d="M 450 540 L 510 530 L 550 560" />
+    <path d="M 520 570 L 570 560 L 610 600" />
+  </g>
+
+  <!-- Facility Marker Pins & Labels -->
+  <g transform="translate(680, 110)" class="shadow-box">
+    <rect width="180" height="90" rx="6" fill="#FFFFFF" stroke="#0284C7" stroke-width="2" />
+    <rect x="5" y="5" width="170" height="22" rx="4" fill="#0284C7" />
+    <text x="90" y="20" text-anchor="middle" class="font-sans bold" font-size="11" fill="#FFFFFF">Kantor Desa Jatilor</text>
+    <rect x="10" y="32" width="160" height="50" rx="3" fill="#E2E8F0" />
+    <circle cx="90" cy="57" r="16" fill="#0284C7" opacity="0.3" />
+    <text x="90" y="61" text-anchor="middle" class="font-sans semibold" font-size="10" fill="#0369A1">🏛️ Gedung Balai</text>
+    <path d="M 0 50 L -120 70" stroke="#0284C7" stroke-width="2" stroke-dasharray="4 2" />
+  </g>
+
+  <g transform="translate(90, 80)" class="shadow-box">
+    <rect width="170" height="85" rx="6" fill="#FFFFFF" stroke="#16A34A" stroke-width="2" />
+    <rect x="5" y="5" width="160" height="22" rx="4" fill="#16A34A" />
+    <text x="85" y="20" text-anchor="middle" class="font-sans bold" font-size="11" fill="#FFFFFF">Koperasi Desa Jatilor</text>
+    <rect x="10" y="32" width="150" height="45" rx="3" fill="#E2E8F0" />
+    <text x="85" y="58" text-anchor="middle" class="font-sans semibold" font-size="10" fill="#15803D">🏢 Unit Usaha</text>
+    <path d="M 170 50 L 380 180" stroke="#16A34A" stroke-width="2" stroke-dasharray="4 2" />
+  </g>
+
+  <g transform="translate(90, 200)" class="shadow-box">
+    <rect width="170" height="85" rx="6" fill="#FFFFFF" stroke="#EA580C" stroke-width="2" />
+    <rect x="5" y="5" width="160" height="22" rx="4" fill="#EA580C" />
+    <text x="85" y="20" text-anchor="middle" class="font-sans bold" font-size="11" fill="#FFFFFF">SDN 1 Jatilor</text>
+    <rect x="10" y="32" width="150" height="45" rx="3" fill="#E2E8F0" />
+    <text x="85" y="58" text-anchor="middle" class="font-sans semibold" font-size="10" fill="#C2410C">🏫 Sarana Edukasi</text>
+    <path d="M 170 50 L 320 450" stroke="#EA580C" stroke-width="2" stroke-dasharray="4 2" />
+  </g>
+
+  <g transform="translate(680, 230)" class="shadow-box">
+    <rect width="180" height="85" rx="6" fill="#FFFFFF" stroke="#0D9488" stroke-width="2" />
+    <rect x="5" y="5" width="170" height="22" rx="4" fill="#0D9488" />
+    <text x="90" y="20" text-anchor="middle" class="font-sans bold" font-size="11" fill="#FFFFFF">Masjid Al-Fatah</text>
+    <rect x="10" y="32" width="160" height="45" rx="3" fill="#E2E8F0" />
+    <text x="90" y="58" text-anchor="middle" class="font-sans semibold" font-size="10" fill="#0F766E">🕌 Tempat Ibadah</text>
+    <path d="M 0 50 L -140 180" stroke="#0D9488" stroke-width="2" stroke-dasharray="4 2" />
+  </g>
+
+  <g transform="translate(90, 560)" class="shadow-box">
+    <rect width="180" height="85" rx="6" fill="#FFFFFF" stroke="#DC2626" stroke-width="2" />
+    <rect x="5" y="5" width="170" height="22" rx="4" fill="#DC2626" />
+    <text x="90" y="20" text-anchor="middle" class="font-sans bold" font-size="11" fill="#FFFFFF">SMPN 3 Godong</text>
+    <rect x="10" y="32" width="160" height="45" rx="3" fill="#E2E8F0" />
+    <text x="90" y="58" text-anchor="middle" class="font-sans semibold" font-size="10" fill="#B91C1C">🎒 Sekolah Menengah</text>
+    <path d="M 180 30 L 250 -40" stroke="#DC2626" stroke-width="2" stroke-dasharray="4 2" />
+  </g>
+
+  <g transform="translate(680, 520)" class="shadow-box">
+    <rect width="180" height="85" rx="6" fill="#FFFFFF" stroke="#059669" stroke-width="2" />
+    <rect x="5" y="5" width="170" height="22" rx="4" fill="#059669" />
+    <text x="90" y="20" text-anchor="middle" class="font-sans bold" font-size="11" fill="#FFFFFF">Masjid Baitul Mukhlisin</text>
+    <rect x="10" y="32" width="160" height="45" rx="3" fill="#E2E8F0" />
+    <text x="90" y="58" text-anchor="middle" class="font-sans semibold" font-size="10" fill="#047857">🕌 Ibadah &amp; Sosial</text>
+    <path d="M 0 40 L -80 -10" stroke="#059669" stroke-width="2" stroke-dasharray="4 2" />
+  </g>
+
+  <!-- RIGHT PANEL -->
+  <g transform="translate(925, 48)">
+    <rect width="320" height="635" fill="url(#panelGrad)" stroke="#1E293B" stroke-width="2" rx="4" />
+
+    <g transform="translate(15, 15)">
+      <circle cx="28" cy="28" r="22" fill="#E2E8F0" stroke="#CBD5E1" />
+      <text x="28" y="32" text-anchor="middle" font-size="16">🏛️</text>
+      
+      <circle cx="85" cy="28" r="22" fill="#FEF08A" stroke="#EAB308" />
+      <text x="85" y="32" text-anchor="middle" font-size="16">🛡️</text>
+
+      <text x="120" y="22" class="font-sans bold" font-size="10" fill="#1E293B">KABUPATEN GROBOGAN</text>
+      <text x="120" y="36" class="font-sans" font-size="9" fill="#64748B">Kecamatan Godong</text>
+    </g>
+
+    <g transform="translate(15, 75)">
+      <rect width="290" height="60" rx="6" fill="#0F172A" />
+      <text x="145" y="24" text-anchor="middle" class="font-sans bold" font-size="11.5" fill="#F8FAFC" letter-spacing="0.5">PETA ADMINISTRATIF &amp;</text>
+      <text x="145" y="40" text-anchor="middle" class="font-sans bold" font-size="11.5" fill="#38BDF8" letter-spacing="0.5">FASILITAS UMUM DESA JATILOR</text>
+      <text x="145" y="52" text-anchor="middle" class="font-sans" font-size="8.5" fill="#94A3B8">KECAMATAN GODONG · KAB. GROBOGAN</text>
+    </g>
+
+    <g transform="translate(25, 148)">
+      <polygon points="20,0 28,30 20,24 12,30" fill="#0F172A" />
+      <polygon points="20,0 20,24 12,30" fill="#DC2626" />
+      <text x="20" y="-4" text-anchor="middle" class="font-sans bold" font-size="10" fill="#0F172A">U</text>
+
+      <g transform="translate(60, 10)">
+        <text x="0" y="-4" class="font-sans" font-size="8" fill="#334155">0</text>
+        <text x="50" y="-4" class="font-sans" font-size="8" fill="#334155">150</text>
+        <text x="100" y="-4" class="font-sans" font-size="8" fill="#334155">300</text>
+        <text x="150" y="-4" class="font-sans" font-size="8" fill="#334155">450</text>
+        <text x="200" y="-4" class="font-sans" font-size="8" fill="#334155">600 m</text>
+        <rect x="0" y="0" width="50" height="6" fill="#0F172A" />
+        <rect x="50" y="0" width="50" height="6" fill="#FFFFFF" stroke="#0F172A" />
+        <rect x="100" y="0" width="50" height="6" fill="#0F172A" />
+        <rect x="150" y="0" width="50" height="6" fill="#FFFFFF" stroke="#0F172A" />
+      </g>
+    </g>
+
+    <g transform="translate(15, 195)">
+      <rect width="290" height="235" rx="6" fill="#FFFFFF" stroke="#E2E8F0" />
+      <text x="15" y="20" class="font-sans bold" font-size="11" fill="#0F172A">LEGENDA PETA</text>
+
+      <g transform="translate(15, 34)" class="font-sans" font-size="9.5" fill="#334155">
+        <line x1="0" y1="8" x2="24" y2="8" stroke="#EAB308" stroke-width="3" stroke-dasharray="6 2" />
+        <text x="32" y="11">Batas Administrasi Desa</text>
+
+        <line x1="0" y1="26" x2="24" y2="26" stroke="#FDE047" stroke-width="2" stroke-dasharray="4 2" />
+        <text x="32" y="29">Batas Rukun Tetangga (RT)</text>
+
+        <line x1="0" y1="44" x2="24" y2="44" stroke="#0284C7" stroke-width="2.5" />
+        <text x="32" y="47">Sungai &amp; Aliran Air</text>
+
+        <line x1="0" y1="62" x2="24" y2="62" stroke="#EF4444" stroke-width="2" />
+        <text x="32" y="65">Jaringan Jalan Desa</text>
+
+        <circle cx="10" cy="80" r="4" fill="#10B981" />
+        <text x="32" y="83">Dusun Mulungan</text>
+
+        <circle cx="10" cy="98" r="4" fill="#06B6D4" />
+        <text x="32" y="101">Dusun Krajan Jatilor</text>
+
+        <circle cx="10" cy="116" r="4" fill="#3B82F6" />
+        <text x="32" y="119">Dusun Tempuran</text>
+
+        <polygon points="10,130 15,138 5,138" fill="#0284C7" />
+        <text x="32" y="137">Kantor Desa Jatilor</text>
+
+        <circle cx="10" cy="154" r="4" fill="#0D9488" />
+        <text x="32" y="157">Masjid &amp; Mushola</text>
+
+        <rect x="6" y="169" width="8" height="8" fill="#EA580C" />
+        <text x="32" y="176">Sekolah (SDN 1 Jatilor, SMPN 3)</text>
+
+        <polygon points="10,188 14,196 6,196" fill="#16A34A" />
+        <text x="32" y="194">Koperasi &amp; Sarana Usaha</text>
+      </g>
+    </g>
+
+    <g transform="translate(15, 442)">
+      <rect width="290" height="88" rx="6" fill="#F1F5F9" stroke="#CBD5E1" />
+      <text x="12" y="16" class="font-sans bold" font-size="9.5" fill="#334155">Index Peta Grobogan :</text>
+      <path d="M 140 28 Q 180 20 220 35 T 260 55 T 240 75 T 160 70 Z" fill="#94A3B8" opacity="0.4" />
+      <rect x="180" y="40" width="28" height="22" fill="none" stroke="#DC2626" stroke-width="1.8" />
+      <text x="12" y="40" class="font-sans" font-size="8.5" fill="#64748B">Sistem Koordinat: WGS 84</text>
+      <text x="12" y="55" class="font-sans" font-size="8.5" fill="#64748B">Proyeksi: UTM Zone 49S</text>
+      <text x="12" y="70" class="font-sans" font-size="8.5" fill="#64748B">Basemap: Google Satellite</text>
+    </g>
+
+    <g transform="translate(15, 542)">
+      <rect width="290" height="80" rx="6" fill="#0F172A" />
+      <circle cx="34" cy="40" r="18" fill="#1E293B" stroke="#38BDF8" stroke-width="1.5" />
+      <text x="34" y="44" text-anchor="middle" font-size="14">🎓</text>
+      <text x="64" y="26" class="font-sans bold" font-size="10.5" fill="#F8FAFC">KKN PPM KELOMPOK 71</text>
+      <text x="64" y="40" class="font-sans semibold" font-size="9.5" fill="#38BDF8">Desa Jatilor · Kec. Godong</text>
+      <text x="64" y="54" class="font-sans" font-size="8.5" fill="#94A3B8">Universitas Muhammadiyah Semarang</text>
+      <text x="64" y="67" class="font-sans bold" font-size="8.5" fill="#E2E8F0">Dibuat menggunakan QGIS 3.x</text>
+    </g>
+  </g>
+</svg>

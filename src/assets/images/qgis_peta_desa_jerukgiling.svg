@@ -1,0 +1,329 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="100%" height="100%">
+  <defs>
+    <style>
+      .font-sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+      .bold { font-weight: 700; }
+      .semibold { font-weight: 600; }
+      .medium { font-weight: 500; }
+      .shadow-box { filter: drop-shadow(0 4px 10px rgba(0, 0, 0, 0.3)); }
+    </style>
+    <linearGradient id="satJerukGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2F3E2B" />
+      <stop offset="40%" stop-color="#3D5037" />
+      <stop offset="75%" stop-color="#2D3C28" />
+      <stop offset="100%" stop-color="#1E2A1B" />
+    </linearGradient>
+    <pattern id="contourPattern" width="50" height="50" patternUnits="userSpaceOnUse">
+      <path d="M 0 25 Q 25 0 50 25 T 100 25" fill="none" stroke="#4D6345" stroke-width="0.75" opacity="0.3" />
+      <path d="M 0 45 Q 25 20 50 45 T 100 45" fill="none" stroke="#5C7552" stroke-width="0.5" opacity="0.2" />
+    </pattern>
+    <linearGradient id="panelJerukGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="100%" stop-color="#F8FAFC" />
+    </linearGradient>
+  </defs>
+
+  <!-- Outer Frame -->
+  <rect width="1280" height="720" fill="#0A0A0C" />
+  
+  <!-- Canvas Paper -->
+  <rect x="20" y="20" width="1240" height="680" fill="#FFFFFF" rx="4" stroke="#CBD5E1" stroke-width="1.5" />
+
+  <!-- Coordinates Bar -->
+  <g fill="#475569" font-size="10" class="font-sans">
+    <text x="120" y="38">110.215</text>
+    <text x="260" y="38">110.220</text>
+    <text x="400" y="38">110.225</text>
+    <text x="540" y="38">110.230</text>
+    <text x="680" y="38">110.235</text>
+    <text x="820" y="38">110.240</text>
+  </g>
+
+  <!-- Main Map Area (Satellite + Terrain of Jerukgiling, Kendal) -->
+  <rect x="35" y="48" width="820" height="635" fill="url(#satJerukGrad)" stroke="#1E293B" stroke-width="2" />
+  <rect x="35" y="48" width="820" height="635" fill="url(#contourPattern)" />
+
+  <!-- River System (Sungai Kendal) -->
+  <path d="M 40 420 Q 180 380 280 440 T 450 360 T 600 240 T 800 220" fill="none" stroke="#38BDF8" stroke-width="4.5" opacity="0.85" />
+  <path d="M 280 440 Q 320 540 340 680" fill="none" stroke="#0284C7" stroke-width="3" opacity="0.8" />
+  <path d="M 450 360 Q 480 200 440 60" fill="none" stroke="#0284C7" stroke-width="3" opacity="0.8" />
+
+  <!-- Desa Jerukgiling Boundary Polygon (Yellow outline) -->
+  <path d="M 430 130 
+           C 510 140, 560 210, 580 280
+           C 610 370, 640 450, 600 520
+           C 570 570, 520 620, 420 640
+           C 310 660, 220 630, 180 580
+           C 150 540, 190 490, 230 460
+           C 270 430, 290 390, 310 330
+           C 330 270, 310 220, 340 170
+           C 370 130, 400 125, 430 130 Z"
+        fill="#EAB308" fill-opacity="0.2" stroke="#EAB308" stroke-width="5" stroke-dasharray="14 4" />
+
+  <!-- Internal Roads (Jalan Desa) -->
+  <g stroke="#EF4444" stroke-width="2.5" fill="none" stroke-linecap="round">
+    <path d="M 250 450 L 340 420 L 420 400 L 510 430 L 560 480" />
+    <path d="M 340 420 L 370 340 L 420 280 L 450 200" />
+    <path d="M 420 400 L 440 490 L 410 560 L 380 610" />
+    <path d="M 350 460 L 320 520 L 260 560" />
+    <path d="M 450 360 L 500 320 L 540 310" />
+  </g>
+
+  <!-- Irigasi Sungai (Cyan dashed lines) -->
+  <g stroke="#06B6D4" stroke-width="2" stroke-dasharray="6 3" fill="none">
+    <path d="M 370 410 L 430 450 L 490 460" />
+    <path d="M 400 320 L 460 300 L 520 340" />
+  </g>
+
+  <!-- CALLOUT LABELS & PHOTOS -->
+  <!-- Top Left: Masjid Al-Muttaqin -->
+  <g transform="translate(50, 60)" class="shadow-box">
+    <rect width="130" height="75" rx="5" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.8" />
+    <rect x="4" y="4" width="122" height="18" rx="3" fill="#0D9488" />
+    <text x="65" y="16" text-anchor="middle" class="font-sans bold" font-size="9" fill="#FFFFFF">Masjid Al-Muttaqin</text>
+    <rect x="8" y="26" width="114" height="42" rx="3" fill="#E2E8F0" />
+    <text x="65" y="50" text-anchor="middle" class="font-sans semibold" font-size="9" fill="#0F766E">🕌 Masjid Utama</text>
+    <path d="M 130 50 L 310 240" stroke="#0D9488" stroke-width="1.8" stroke-dasharray="3 2" />
+  </g>
+
+  <!-- Jembatan Pelangi -->
+  <g transform="translate(195, 60)" class="shadow-box">
+    <rect width="130" height="75" rx="5" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.8" />
+    <rect x="4" y="4" width="122" height="18" rx="3" fill="#F59E0B" />
+    <text x="65" y="16" text-anchor="middle" class="font-sans bold" font-size="9" fill="#FFFFFF">Jembatan Pelangi</text>
+    <rect x="8" y="26" width="114" height="42" rx="3" fill="#FEF3C7" />
+    <text x="65" y="50" text-anchor="middle" class="font-sans semibold" font-size="9" fill="#D97706">🌈 Ikon Wisata</text>
+    <path d="M 65 75 L 280 430" stroke="#F59E0B" stroke-width="1.8" stroke-dasharray="3 2" />
+  </g>
+
+  <!-- Kolam Ikan & Kolam Belut -->
+  <g transform="translate(340, 60)" class="shadow-box">
+    <rect width="130" height="75" rx="5" fill="#FFFFFF" stroke="#0284C7" stroke-width="1.8" />
+    <rect x="4" y="4" width="122" height="18" rx="3" fill="#0284C7" />
+    <text x="65" y="16" text-anchor="middle" class="font-sans bold" font-size="8.5" fill="#FFFFFF">Kolam Ikan &amp; Belut</text>
+    <rect x="8" y="26" width="114" height="42" rx="3" fill="#E0F2FE" />
+    <text x="65" y="50" text-anchor="middle" class="font-sans semibold" font-size="9" fill="#0369A1">🐟 Budidaya Perikanan</text>
+    <path d="M 65 75 L 430 180" stroke="#0284C7" stroke-width="1.8" stroke-dasharray="3 2" />
+  </g>
+
+  <!-- MDT dan TPQ Jerukgiling -->
+  <g transform="translate(50, 160)" class="shadow-box">
+    <rect width="130" height="75" rx="5" fill="#FFFFFF" stroke="#16A34A" stroke-width="1.8" />
+    <rect x="4" y="4" width="122" height="18" rx="3" fill="#16A34A" />
+    <text x="65" y="16" text-anchor="middle" class="font-sans bold" font-size="8.5" fill="#FFFFFF">MDT &amp; TPQ Jerukgiling</text>
+    <rect x="8" y="26" width="114" height="42" rx="3" fill="#DCFCE7" />
+    <text x="65" y="50" text-anchor="middle" class="font-sans semibold" font-size="9" fill="#15803D">📖 Pendidikan Agama</text>
+    <path d="M 130 40 L 320 360" stroke="#16A34A" stroke-width="1.8" stroke-dasharray="3 2" />
+  </g>
+
+  <!-- PKD Jerukgiling -->
+  <g transform="translate(50, 260)" class="shadow-box">
+    <rect width="130" height="75" rx="5" fill="#FFFFFF" stroke="#DC2626" stroke-width="1.8" />
+    <rect x="4" y="4" width="122" height="18" rx="3" fill="#DC2626" />
+    <text x="65" y="16" text-anchor="middle" class="font-sans bold" font-size="9" fill="#FFFFFF">PKD Jerukgiling</text>
+    <rect x="8" y="26" width="114" height="42" rx="3" fill="#FEE2E2" />
+    <text x="65" y="50" text-anchor="middle" class="font-sans semibold" font-size="9" fill="#B91C1C">🏥 Pos Kesehatan</text>
+    <path d="M 130 40 L 340 410" stroke="#DC2626" stroke-width="1.8" stroke-dasharray="3 2" />
+  </g>
+
+  <!-- Mushola Darussalam -->
+  <g transform="translate(50, 360)" class="shadow-box">
+    <rect width="130" height="75" rx="5" fill="#FFFFFF" stroke="#059669" stroke-width="1.8" />
+    <rect x="4" y="4" width="122" height="18" rx="3" fill="#059669" />
+    <text x="65" y="16" text-anchor="middle" class="font-sans bold" font-size="8.5" fill="#FFFFFF">Mushola Darussalam</text>
+    <rect x="8" y="26" width="114" height="42" rx="3" fill="#E2E8F0" />
+    <text x="65" y="50" text-anchor="middle" class="font-sans semibold" font-size="9" fill="#047857">🕌 Tempat Ibadah</text>
+    <path d="M 130 40 L 330 440" stroke="#059669" stroke-width="1.8" stroke-dasharray="3 2" />
+  </g>
+
+  <!-- SDN Jerukgiling & PAUD KB Melati (Right side) -->
+  <g transform="translate(680, 260)" class="shadow-box">
+    <rect width="140" height="75" rx="5" fill="#FFFFFF" stroke="#EA580C" stroke-width="1.8" />
+    <rect x="4" y="4" width="132" height="18" rx="3" fill="#EA580C" />
+    <text x="70" y="16" text-anchor="middle" class="font-sans bold" font-size="9" fill="#FFFFFF">SDN Jerukgiling</text>
+    <rect x="8" y="26" width="124" height="42" rx="3" fill="#FFEDD5" />
+    <text x="70" y="50" text-anchor="middle" class="font-sans semibold" font-size="9" fill="#C2410C">🏫 Sekolah Dasar</text>
+    <path d="M 0 40 L -250 140" stroke="#EA580C" stroke-width="1.8" stroke-dasharray="3 2" />
+  </g>
+
+  <g transform="translate(680, 360)" class="shadow-box">
+    <rect width="140" height="75" rx="5" fill="#FFFFFF" stroke="#9333EA" stroke-width="1.8" />
+    <rect x="4" y="4" width="132" height="18" rx="3" fill="#9333EA" />
+    <text x="70" y="16" text-anchor="middle" class="font-sans bold" font-size="9" fill="#FFFFFF">PAUD KB Melati</text>
+    <rect x="8" y="26" width="124" height="42" rx="3" fill="#F3E8FF" />
+    <text x="70" y="50" text-anchor="middle" class="font-sans semibold" font-size="9" fill="#7E22CE">🧒 Pendidikan Usia Dini</text>
+    <path d="M 0 40 L -240 70" stroke="#9333EA" stroke-width="1.8" stroke-dasharray="3 2" />
+  </g>
+
+  <!-- Bottom: Kantor Desa & Balai Rakyat, Lapangan, PAM, Daruttaqwa -->
+  <g transform="translate(60, 560)" class="shadow-box">
+    <rect width="150" height="80" rx="5" fill="#FFFFFF" stroke="#0284C7" stroke-width="1.8" />
+    <rect x="4" y="4" width="142" height="18" rx="3" fill="#0284C7" />
+    <text x="75" y="16" text-anchor="middle" class="font-sans bold" font-size="8" fill="#FFFFFF">Kantor Desa &amp; Balai Rakyat</text>
+    <rect x="8" y="26" width="134" height="46" rx="3" fill="#F0F9FF" />
+    <text x="75" y="52" text-anchor="middle" class="font-sans semibold" font-size="9" fill="#0369A1">🏛️ Pusat Pemerintahan</text>
+    <path d="M 150 20 L 320 -140" stroke="#0284C7" stroke-width="1.8" stroke-dasharray="3 2" />
+  </g>
+
+  <g transform="translate(230, 560)" class="shadow-box">
+    <rect width="130" height="80" rx="5" fill="#FFFFFF" stroke="#16A34A" stroke-width="1.8" />
+    <rect x="4" y="4" width="122" height="18" rx="3" fill="#16A34A" />
+    <text x="65" y="16" text-anchor="middle" class="font-sans bold" font-size="8.5" fill="#FFFFFF">Lapangan Jerukgiling</text>
+    <rect x="8" y="26" width="114" height="46" rx="3" fill="#DCFCE7" />
+    <text x="65" y="52" text-anchor="middle" class="font-sans semibold" font-size="9" fill="#15803D">⚽ Sarana Olahraga</text>
+    <path d="M 65 0 L 150 -100" stroke="#16A34A" stroke-width="1.8" stroke-dasharray="3 2" />
+  </g>
+
+  <g transform="translate(380, 560)" class="shadow-box">
+    <rect width="130" height="80" rx="5" fill="#FFFFFF" stroke="#0284C7" stroke-width="1.8" />
+    <rect x="4" y="4" width="122" height="18" rx="3" fill="#0284C7" />
+    <text x="65" y="16" text-anchor="middle" class="font-sans bold" font-size="8.5" fill="#FFFFFF">PAM Jerukgiling</text>
+    <rect x="8" y="26" width="114" height="46" rx="3" fill="#E0F2FE" />
+    <text x="65" y="52" text-anchor="middle" class="font-sans semibold" font-size="9" fill="#0369A1">💧 Air Bersih Warga</text>
+    <path d="M 65 0 L 40 -80" stroke="#0284C7" stroke-width="1.8" stroke-dasharray="3 2" />
+  </g>
+
+  <g transform="translate(530, 560)" class="shadow-box">
+    <rect width="140" height="80" rx="5" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.8" />
+    <rect x="4" y="4" width="132" height="18" rx="3" fill="#0D9488" />
+    <text x="70" y="16" text-anchor="middle" class="font-sans bold" font-size="8.5" fill="#FFFFFF">Mushola Daruttaqwa</text>
+    <rect x="8" y="26" width="124" height="46" rx="3" fill="#CCFBF1" />
+    <text x="70" y="52" text-anchor="middle" class="font-sans semibold" font-size="9" fill="#0F766E">🕌 Sarana Ibadah</text>
+    <path d="M 30 0 L -80 -120" stroke="#0D9488" stroke-width="1.8" stroke-dasharray="3 2" />
+  </g>
+
+  <!-- ============================================== -->
+  <!-- RIGHT SIDEBAR (JERUKGILING KENDAL & ALMA ATA)  -->
+  <!-- ============================================== -->
+  <g transform="translate(875, 48)">
+    <rect width="370" height="635" fill="url(#panelJerukGrad)" stroke="#1E293B" stroke-width="2" rx="4" />
+
+    <!-- Top Logos: Kendal + Desa Jerukgiling -->
+    <g transform="translate(20, 15)">
+      <circle cx="28" cy="28" r="22" fill="#E2E8F0" stroke="#CBD5E1" />
+      <text x="28" y="32" text-anchor="middle" font-size="16">🛡️</text>
+      
+      <circle cx="85" cy="28" r="22" fill="#DCFCE7" stroke="#16A34A" />
+      <text x="85" y="32" text-anchor="middle" font-size="16">🍊</text>
+
+      <text x="120" y="22" class="font-sans bold" font-size="10.5" fill="#1E293B">KABUPATEN KENDAL</text>
+      <text x="120" y="36" class="font-sans" font-size="9" fill="#64748B">Kecamatan Ngesti Widdhi</text>
+    </g>
+
+    <!-- Title Banner -->
+    <g transform="translate(20, 75)">
+      <rect width="330" height="60" rx="6" fill="#0F172A" />
+      <text x="165" y="24" text-anchor="middle" class="font-sans bold" font-size="12" fill="#F8FAFC" letter-spacing="0.5">PETA ADMINISTRASI &amp;</text>
+      <text x="165" y="40" text-anchor="middle" class="font-sans bold" font-size="12" fill="#10B981" letter-spacing="0.5">FASILITAS UMUM DESA JERUKGILING</text>
+      <text x="165" y="52" text-anchor="middle" class="font-sans" font-size="8.5" fill="#94A3B8">KAB. KENDAL · JAWA TENGAH</text>
+    </g>
+
+    <!-- Scale & North Arrow -->
+    <g transform="translate(30, 148)">
+      <polygon points="18,0 25,28 18,22 11,28" fill="#0F172A" />
+      <polygon points="18,0 18,22 11,28" fill="#DC2626" />
+      <text x="18" y="-3" text-anchor="middle" class="font-sans bold" font-size="10" fill="#0F172A">U</text>
+
+      <g transform="translate(55, 10)">
+        <text x="0" y="-4" class="font-sans" font-size="8" fill="#334155">0</text>
+        <text x="45" y="-4" class="font-sans" font-size="8" fill="#334155">0.2</text>
+        <text x="90" y="-4" class="font-sans" font-size="8" fill="#334155">0.4</text>
+        <text x="135" y="-4" class="font-sans" font-size="8" fill="#334155">0.6</text>
+        <text x="180" y="-4" class="font-sans" font-size="8" fill="#334155">0.8</text>
+        <text x="225" y="-4" class="font-sans" font-size="8" fill="#334155">1 km</text>
+        <rect x="0" y="0" width="45" height="6" fill="#0F172A" />
+        <rect x="45" y="0" width="45" height="6" fill="#FFFFFF" stroke="#0F172A" />
+        <rect x="90" y="0" width="45" height="6" fill="#0F172A" />
+        <rect x="135" y="0" width="45" height="6" fill="#FFFFFF" stroke="#0F172A" />
+        <rect x="180" y="0" width="45" height="6" fill="#0F172A" />
+      </g>
+    </g>
+
+    <!-- Legenda Peta Jerukgiling -->
+    <g transform="translate(20, 195)">
+      <rect width="330" height="235" rx="6" fill="#FFFFFF" stroke="#E2E8F0" />
+      <text x="15" y="20" class="font-sans bold" font-size="11" fill="#0F172A">LEGENDA PETA</text>
+
+      <g transform="translate(15, 30)" class="font-sans" font-size="9" fill="#334155">
+        <line x1="0" y1="8" x2="22" y2="8" stroke="#EAB308" stroke-width="3" stroke-dasharray="6 2" />
+        <text x="28" y="11">Batas Desa Jerukgiling</text>
+
+        <line x1="165" y1="8" x2="187" y2="8" stroke="#0284C7" stroke-width="2.5" />
+        <text x="193" y="11">PAM Jerukgiling</text>
+
+        <line x1="0" y1="26" x2="22" y2="26" stroke="#0284C7" stroke-width="2.5" />
+        <text x="28" y="29">Sungai &amp; Saluran Air</text>
+
+        <circle cx="176" cy="26" r="3.5" fill="#F59E0B" />
+        <text x="193" y="29">Jembatan Pelangi</text>
+
+        <line x1="0" y1="44" x2="22" y2="44" stroke="#EF4444" stroke-width="2" />
+        <text x="28" y="47">Jalan Utama &amp; Lingkungan</text>
+
+        <circle cx="176" cy="44" r="3.5" fill="#06B6D4" />
+        <text x="193" y="47">Irigasi Sungai</text>
+
+        <circle cx="8" cy="62" r="3.5" fill="#0D9488" />
+        <text x="28" y="65">Mushola Darussalam</text>
+
+        <circle cx="176" cy="62" r="3.5" fill="#EF4444" />
+        <text x="193" y="65">Kolam Belut</text>
+
+        <circle cx="8" cy="80" r="3.5" fill="#10B981" />
+        <text x="28" y="83">Mushola Babussalam</text>
+
+        <circle cx="176" cy="80" r="3.5" fill="#6366F1" />
+        <text x="193" y="83">Kolam Ikan Jerukgiling</text>
+
+        <polygon points="8,94 12,100 4,100" fill="#0D9488" />
+        <text x="28" y="99">Masjid Al-Muttaqin</text>
+
+        <circle cx="176" cy="98" r="3.5" fill="#9333EA" />
+        <text x="193" y="101">MDT &amp; TPQ Jerukgiling</text>
+
+        <circle cx="8" cy="116" r="3.5" fill="#059669" />
+        <text x="28" y="119">Mushola Daruttaqwa</text>
+
+        <circle cx="176" cy="116" r="3.5" fill="#EC4899" />
+        <text x="193" y="119">PAUD KB Melati</text>
+
+        <polygon points="8,130 13,137 3,137" fill="#0284C7" />
+        <text x="28" y="137">Kantor Balai Rakyat</text>
+
+        <polygon points="176,130 180,137 172,137" fill="#DC2626" />
+        <text x="193" y="137">PKD Jerukgiling</text>
+
+        <rect x="4" y="148" width="8" height="8" fill="#EA580C" />
+        <text x="28" y="155">SDN Jerukgiling</text>
+
+        <circle cx="176" cy="152" r="3.5" fill="#16A34A" />
+        <text x="193" y="155">Lapangan Sepakbola</text>
+
+        <text x="28" y="174" class="font-sans semibold" fill="#64748B">Basemap: Google Satellite &amp; Terrain</text>
+        <text x="28" y="188" class="font-sans semibold" fill="#64748B">Sumber Data: Ina-Geoportal BIG</text>
+      </g>
+    </g>
+
+    <!-- Index Peta (Kendal) -->
+    <g transform="translate(20, 442)">
+      <rect width="330" height="88" rx="6" fill="#F1F5F9" stroke="#CBD5E1" />
+      <text x="12" y="16" class="font-sans bold" font-size="9.5" fill="#334155">Index Peta Kendal (Ina-Geoportal) :</text>
+      <path d="M 160 28 Q 200 20 250 35 T 300 55 T 270 75 T 190 70 Z" fill="#94A3B8" opacity="0.4" />
+      <rect x="210" y="38" width="30" height="24" fill="none" stroke="#DC2626" stroke-width="1.8" />
+      <text x="12" y="38" class="font-sans" font-size="8.5" fill="#64748B">Sistem Koordinat: WGS 84</text>
+      <text x="12" y="53" class="font-sans" font-size="8.5" fill="#64748B">Proyeksi: Transverse Mercator</text>
+      <text x="12" y="68" class="font-sans" font-size="8.5" fill="#64748B">Lembar Peta: Ina-Geoportal Kendal</text>
+    </g>
+
+    <!-- Legal Approval & KKN Alma Ata -->
+    <g transform="translate(20, 542)">
+      <rect width="330" height="80" rx="6" fill="#0F172A" />
+      <circle cx="34" cy="40" r="18" fill="#1E293B" stroke="#10B981" stroke-width="1.5" />
+      <text x="34" y="44" text-anchor="middle" font-size="14">🎓</text>
+      <text x="64" y="24" class="font-sans bold" font-size="10.5" fill="#F8FAFC">KKN-T 10 DESA JERUKGILING</text>
+      <text x="64" y="38" class="font-sans semibold" font-size="9.5" fill="#10B981">UNIVERSITAS ALMA ATA YOGYAKARTA</text>
+      <text x="64" y="52" class="font-sans" font-size="8" fill="#94A3B8">Disahkan: Kepala Desa &amp; Ketua KKN</text>
+      <text x="64" y="66" class="font-sans bold" font-size="8.5" fill="#E2E8F0">Dibuat menggunakan QGIS 3.x</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,223 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="100%" height="100%">
+  <defs>
+    <style>
+      .font-sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+      .bold { font-weight: 700; }
+      .semibold { font-weight: 600; }
+      .medium { font-weight: 500; }
+      .shadow-card { filter: drop-shadow(0 4px 6px rgba(0, 0, 0, 0.03)); }
+    </style>
+    <linearGradient id="blueGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#2563EB"/>
+    </linearGradient>
+    <linearGradient id="purpleGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#4F46E5"/>
+    </linearGradient>
+    <linearGradient id="greenGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background canvas -->
+  <rect width="1280" height="720" fill="#F8FAFC" />
+
+  <!-- Top Navbar Background -->
+  <rect x="250" y="0" width="1030" height="70" fill="#FFFFFF" />
+  <line x1="250" y1="70" x2="1280" y2="70" stroke="#E2E8F0" stroke-width="1.5" />
+
+  <!-- Top Navbar User Info -->
+  <text x="280" y="42" class="font-sans" font-size="15" fill="#475569">
+    Selamat datang, <tspan class="bold" fill="#0F172A">Administrator</tspan>
+  </text>
+
+  <!-- Notification Bell Icon -->
+  <g transform="translate(1150, 26)">
+    <path d="M12 2C8.13 2 5 5.13 5 9v5l-2 2v1h18v-1l-2-2V9c0-3.87-3.13-7-7-7z" fill="none" stroke="#64748B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M9 19c0 1.66 1.34 3 3 3s3-1.34 3-3" fill="none" stroke="#64748B" stroke-width="1.8" stroke-linecap="round"/>
+    <circle cx="16" cy="4" r="3.5" fill="#EF4444" />
+  </g>
+
+  <!-- Admin Avatar "A" -->
+  <circle cx="1225" cy="35" r="18" fill="#E0F2FE" />
+  <text x="1225" y="41" text-anchor="middle" class="font-sans bold" font-size="15" fill="#0284C7">A</text>
+
+  <!-- Sidebar Container -->
+  <rect x="0" y="0" width="250" height="720" fill="#FFFFFF" />
+  <line x1="250" y1="0" x2="250" y2="720" stroke="#E2E8F0" stroke-width="1.5" />
+
+  <!-- Sidebar Brand Logo -->
+  <text x="32" y="52" class="font-sans bold" font-size="24" fill="#2563EB" letter-spacing="-0.5">simKGB APP</text>
+  <text x="32" y="74" class="font-sans semibold" font-size="10" fill="#94A3B8" letter-spacing="1.5">ADMIN PANEL</text>
+
+  <!-- Sidebar Menu Items -->
+  <!-- 1. Dashboard (Active) -->
+  <rect x="16" y="110" width="218" height="46" rx="10" fill="#EFF6FF" />
+  <g transform="translate(32, 123)" fill="#2563EB">
+    <rect x="0" y="0" width="8" height="8" rx="2" />
+    <rect x="11" y="0" width="8" height="8" rx="2" />
+    <rect x="0" y="11" width="8" height="8" rx="2" />
+    <rect x="11" y="11" width="8" height="8" rx="2" />
+  </g>
+  <text x="65" y="139" class="font-sans semibold" font-size="14" fill="#2563EB">Dashboard</text>
+
+  <!-- 2. Profil Saya -->
+  <g transform="translate(32, 180)" fill="none" stroke="#64748B" stroke-width="1.8" stroke-linecap="round">
+    <circle cx="9" cy="6" r="4.5" />
+    <path d="M1 18c0-4 4-6.5 8-6.5s8 2.5 8 6.5" />
+  </g>
+  <text x="65" y="194" class="font-sans medium" font-size="13.5" fill="#64748B">Profil Saya</text>
+
+  <!-- 3. Manajemen Pegawai -->
+  <g transform="translate(32, 235)" fill="none" stroke="#64748B" stroke-width="1.8" stroke-linecap="round">
+    <circle cx="7" cy="6" r="3.5" />
+    <path d="M1 17c0-3 3-5 6-5s6 2 6 5" />
+    <circle cx="15" cy="6" r="3" />
+    <path d="M14 12c2.5.5 4 1.8 4 4.5" />
+  </g>
+  <text x="65" y="249" class="font-sans medium" font-size="13.5" fill="#64748B">Manajemen Pegawai</text>
+
+  <!-- 4. Nomenklatur Jabatan -->
+  <g transform="translate(32, 290)" fill="none" stroke="#64748B" stroke-width="1.8" stroke-linecap="round">
+    <rect x="2" y="5" width="16" height="12" rx="2" />
+    <path d="M6 5V3a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2" />
+    <line x1="2" y1="10" x2="18" y2="10" />
+  </g>
+  <text x="65" y="304" class="font-sans medium" font-size="13.5" fill="#64748B">Nomenklatur Jabatan</text>
+
+  <!-- 5. Unit Kerja -->
+  <g transform="translate(32, 345)" fill="none" stroke="#64748B" stroke-width="1.8" stroke-linecap="round">
+    <rect x="2" y="2" width="16" height="16" rx="2" />
+    <line x1="6" y1="6" x2="8" y2="6" />
+    <line x1="12" y1="6" x2="14" y2="6" />
+    <line x1="6" y1="10" x2="8" y2="10" />
+    <line x1="12" y1="10" x2="14" y2="10" />
+    <path d="M8 18v-4h4v4" />
+  </g>
+  <text x="65" y="359" class="font-sans medium" font-size="13.5" fill="#64748B">Unit Kerja</text>
+
+  <!-- 6. Notifikasi Kenaikan -->
+  <g transform="translate(32, 400)" fill="none" stroke="#64748B" stroke-width="1.8" stroke-linecap="round">
+    <polyline points="2 14 7 9 12 13 18 4" />
+    <polyline points="13 4 18 4 18 9" />
+  </g>
+  <text x="65" y="414" class="font-sans medium" font-size="13.5" fill="#64748B">Notifikasi Kenaikan</text>
+
+  <!-- 7. Laporan -->
+  <g transform="translate(32, 455)" fill="none" stroke="#64748B" stroke-width="1.8" stroke-linecap="round">
+    <path d="M14 2H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V8z" />
+    <polyline points="14 2 14 8 20 8" />
+    <line x1="8" y1="12" x2="12" y2="12" />
+    <line x1="8" y1="15" x2="12" y2="15" />
+  </g>
+  <text x="65" y="469" class="font-sans medium" font-size="13.5" fill="#64748B">Laporan</text>
+
+  <!-- Bottom: Keluar -->
+  <g transform="translate(32, 660)" fill="none" stroke="#EF4444" stroke-width="2" stroke-linecap="round">
+    <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4" />
+    <polyline points="16 17 21 12 16 7" />
+    <line x1="21" y1="12" x2="9" y2="12" />
+  </g>
+  <text x="65" y="675" class="font-sans semibold" font-size="14" fill="#EF4444">Keluar</text>
+
+  <!-- Main Content Dashboard -->
+  <!-- Heading -->
+  <text x="280" y="125" class="font-sans bold" font-size="24" fill="#0F172A">Ringkasan Statistik</text>
+  <text x="280" y="150" class="font-sans" font-size="14" fill="#64748B">Monitor data kepegawaian dan distribusi jabatan.</text>
+
+  <!-- 3 Metric Cards -->
+  <!-- Card 1: Total Pegawai -->
+  <rect x="280" y="175" width="290" height="110" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" class="shadow-card" />
+  <rect x="305" y="198" width="56" height="56" rx="14" fill="url(#blueGradient)" />
+  <g transform="translate(322, 215)" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round">
+    <circle cx="7" cy="6" r="3.5" />
+    <path d="M1 18c0-3.5 3-5.5 6-5.5s6 2 6 5.5" />
+    <circle cx="15" cy="6" r="3" />
+    <path d="M14 13c2.5.5 4 1.8 4 4.5" />
+  </g>
+  <text x="380" y="215" class="font-sans bold" font-size="11" fill="#64748B" letter-spacing="1">TOTAL PEGAWAI</text>
+  <text x="380" y="250" class="font-sans bold" font-size="32" fill="#0F172A">4</text>
+
+  <!-- Card 2: Total Unit Kerja -->
+  <rect x="590" y="175" width="290" height="110" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" class="shadow-card" />
+  <rect x="615" y="198" width="56" height="56" rx="14" fill="url(#purpleGradient)" />
+  <g transform="translate(633, 215)" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round">
+    <rect x="2" y="2" width="16" height="16" rx="2" />
+    <line x1="6" y1="6" x2="8" y2="6" />
+    <line x1="12" y1="6" x2="14" y2="6" />
+    <line x1="6" y1="10" x2="8" y2="10" />
+    <line x1="12" y1="10" x2="14" y2="10" />
+    <path d="M8 18v-4h4v4" />
+  </g>
+  <text x="690" y="215" class="font-sans bold" font-size="11" fill="#64748B" letter-spacing="1">TOTAL UNIT KERJA</text>
+  <text x="690" y="250" class="font-sans bold" font-size="32" fill="#0F172A">4</text>
+
+  <!-- Card 3: Nomenklatur Jabatan -->
+  <rect x="900" y="175" width="345" height="110" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" class="shadow-card" />
+  <rect x="925" y="198" width="56" height="56" rx="14" fill="url(#greenGradient)" />
+  <g transform="translate(943, 216)" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round">
+    <rect x="2" y="5" width="16" height="12" rx="2" />
+    <path d="M6 5V3a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2" />
+    <line x1="2" y1="10" x2="18" y2="10" />
+  </g>
+  <text x="1000" y="215" class="font-sans bold" font-size="11" fill="#64748B" letter-spacing="1">NOMENKLATUR JABATAN</text>
+  <text x="1000" y="250" class="font-sans bold" font-size="32" fill="#0F172A">54</text>
+
+  <!-- Charts Row -->
+  <!-- Chart Card 1: Statistik Nomenklatur Jabatan -->
+  <rect x="280" y="310" width="600" height="380" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" class="shadow-card" />
+  <!-- Chart 1 Header -->
+  <g transform="translate(310, 335)">
+    <rect x="0" y="3" width="18" height="13" rx="2" fill="none" stroke="#0284C7" stroke-width="2"/>
+    <path d="M5 3V1a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2" fill="none" stroke="#0284C7" stroke-width="2"/>
+    <text x="28" y="16" class="font-sans bold" font-size="16" fill="#0F172A">Statistik Nomenklatur Jabatan</text>
+  </g>
+
+  <!-- Chart Grid Lines & Y-Axis Labels -->
+  <text x="330" y="420" class="font-sans" font-size="12" fill="#94A3B8">8</text>
+  <line x1="350" y1="416" x2="840" y2="416" stroke="#E2E8F0" stroke-dasharray="4,4" stroke-width="1" />
+
+  <text x="330" y="485" class="font-sans" font-size="12" fill="#94A3B8">6</text>
+  <line x1="350" y1="481" x2="840" y2="481" stroke="#E2E8F0" stroke-dasharray="4,4" stroke-width="1" />
+
+  <text x="330" y="550" class="font-sans" font-size="12" fill="#94A3B8">4</text>
+  <line x1="350" y1="546" x2="840" y2="546" stroke="#E2E8F0" stroke-dasharray="4,4" stroke-width="1" />
+
+  <text x="330" y="615" class="font-sans" font-size="12" fill="#94A3B8">2</text>
+  <line x1="350" y1="611" x2="840" y2="611" stroke="#E2E8F0" stroke-dasharray="4,4" stroke-width="1" />
+
+  <!-- Bar 1 (Blue) -->
+  <rect x="380" y="515" width="46" height="135" rx="6" fill="#3B82F6" />
+  <!-- Bar 2 (Green) -->
+  <rect x="495" y="575" width="46" height="75" rx="6" fill="#10B981" />
+  <!-- Bar 3 (Orange) -->
+  <rect x="610" y="620" width="46" height="30" rx="6" fill="#F59E0B" />
+  <!-- Bar 4 (Purple) -->
+  <rect x="725" y="640" width="46" height="10" rx="4" fill="#8B5CF6" />
+
+  <!-- Chart Card 2: Distribusi Gender Pegawai -->
+  <rect x="900" y="310" width="345" height="380" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" class="shadow-card" />
+  <!-- Chart 2 Header -->
+  <g transform="translate(925, 335)">
+    <g fill="none" stroke="#EC4899" stroke-width="2" stroke-linecap="round">
+      <circle cx="7" cy="6" r="3.5" />
+      <path d="M1 18c0-3.5 3-5.5 6-5.5s6 2 6 5.5" />
+    </g>
+    <text x="25" y="16" class="font-sans bold" font-size="16" fill="#0F172A">Distribusi Gender Pegawai</text>
+  </g>
+
+  <!-- Donut Chart -->
+  <!-- Blue Ring Segment (approx 75%) -->
+  <circle cx="1070" cy="510" r="75" fill="none" stroke="#3B82F6" stroke-width="22" stroke-dasharray="353 471" stroke-dashoffset="118" />
+  <!-- Pink Ring Segment (approx 25%) -->
+  <circle cx="1070" cy="510" r="75" fill="none" stroke="#EC4899" stroke-width="22" stroke-dasharray="118 471" stroke-dashoffset="0" />
+
+  <!-- Donut Legend -->
+  <rect x="990" y="640" width="12" height="12" rx="3" fill="#3B82F6" />
+  <text x="1010" y="651" class="font-sans medium" font-size="13" fill="#64748B">Laki-laki</text>
+
+  <rect x="1080" y="640" width="12" height="12" rx="3" fill="#EC4899" />
+  <text x="1100" y="651" class="font-sans medium" font-size="13" fill="#64748B">Perempuan</text>
+</svg>
